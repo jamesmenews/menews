@@ -5,18 +5,18 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![OpenClaw Compatible](https://img.shields.io/badge/OpenClaw-Compatible-blue.svg)](https://openclaw.ai)
 
-**🚀 无需配置，立即使用！** | **📖 [快速开始](QUICKSTART.md)**
+**无需配置，立即使用！** | **[快速开始](QUICKSTART.md)**
 
-## 📖 简介
+## 简介
 
 ME News Skill 是一个为 OpenClaw 设计的技能插件，提供：
 
-- 📰 **实时快讯** - 加密货币行业最新资讯
-- � **完全公开** - 无需认证，开箱即用
-- � **预测市场** - Polymarket 活跃预测事件
-- 🌐 **双语支持** - 中英文无缝切换
+- **实时快讯** - 加密货币行业最新资讯
+- **完全公开** - 无需认证，开箱即用
+- **预测市场** - Polymarket 活跃预测事件
+- **双语支持** - 中英文无缝切换
 
-## 🚀 快速安装
+## 快速安装
 
 ### 使用 ClawHub CLI（推荐）
 
@@ -37,13 +37,13 @@ cd ~/.openclaw/workspace/skills
 git clone https://github.com/your-org/menews.git
 ```
 
-## 🎉 无需配置
+## 无需配置
 
 本 Skill 使用**完全公开的 API**，无需任何认证或配置。
 
 安装后直接使用即可！
 
-## 💡 使用示例
+## 使用示例
 
 安装并配置后，直接向 OpenClaw 提问：
 
@@ -68,7 +68,7 @@ OpenClaw：📰 为您找到最新的加密货币快讯：
 ```
 你：Polymarket 上有什么热门预测？
 
-OpenClaw：🎯 Polymarket 当前活跃的预测事件：
+OpenClaw：Polymarket 当前活跃的预测事件：
 
 1. 2024 年美国总统大选
    市场：Politics | 流动性：$5.2M
@@ -77,14 +77,14 @@ OpenClaw：🎯 Polymarket 当前活跃的预测事件：
    市场：Crypto | 流动性：$2.1M
 ```
 
-## 🎯 触发词
+## 触发词
 
 Skill 会在以下情况自动激活：
 
 - **中文**：新闻、快讯、预测市场、加密货币
 - **英文**：news, flash, crypto, polymarket, prediction
 
-## 📊 API 端点
+## API 端点
 
 **API 基础地址**: `https://agent.me.news`
 
@@ -102,7 +102,7 @@ curl 'https://agent.me.news/skill/poly/events?page=1&size=20&active_only=true'
 
 **完全公开，无需认证！**
 
-## 🔧 开发
+## 开发
 
 ### 本地运行 API 服务
 
@@ -133,7 +133,7 @@ curl 'http://localhost:8000/skill/flash/list' \
   -H 'Authorization: Bearer your-token'
 ```
 
-## 📝 技术栈
+## 技术栈
 
 - **后端框架**：FastAPI
 - **认证方式**：JWT (PyJWT)
@@ -141,7 +141,7 @@ curl 'http://localhost:8000/skill/flash/list' \
 - **HTTP 客户端**：httpx
 - **数据验证**：Pydantic
 
-## 🤝 贡献
+## 贡献
 
 欢迎贡献代码、报告问题或提出建议！
 
@@ -151,22 +151,22 @@ curl 'http://localhost:8000/skill/flash/list' \
 4. 推送到分支 (`git push origin feature/AmazingFeature`)
 5. 开启 Pull Request
 
-## 📄 许可证
+## 许可证
 
 本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情
 
-## 🔗 相关链接
+## 相关链接
 
 - [OpenClaw 官网](https://openclaw.ai)
 - [ClawHub 技能市场](https://clawhub.ai)
 - [ME News 官网](https://me.news)
 - [问题反馈](https://github.com/your-org/news-skill-server/issues)
 
-## 📮 联系方式
+## 联系方式
 
 - **邮箱**：aimpact@me.news
 - **GitHub**：[@your-org](https://github.com/your-org)
 
 ---
 
-**Made with ❤️ for the OpenClaw community**
+**Made for the OpenClaw community**
